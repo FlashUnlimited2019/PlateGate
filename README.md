@@ -5,7 +5,7 @@
 
 # PlateGate: Chinese Parking Gate License Plate Recognition System
 
-基于 YOLOX + DeepSeek-OCR 的车牌检测与识别系统。
+基于 [YOLOX](https://github.com/Megvii-BaseDetection/YOLOX) + [DeepSeek-OCR](https://github.com/deepseek-ai/DeepSeek-OCR) 的车牌检测与识别系统。
 
 ## 功能特点
 
