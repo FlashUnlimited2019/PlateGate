@@ -21,7 +21,7 @@ from plategate.plate_detection_system import batch_detect_plates
 # ============== 配置区域（根据实际情况修改）==============
 
 # DeepSeek-OCR 模型路径
-MODEL_DIR = "/data/chen/models/deepseek-ai/DeepSeek-OCR"
+MODEL_DIR = "deepseek-ai/DeepSeek-OCR"
 
 # 测试图片目录
 IMAGES_DIR = "images"
