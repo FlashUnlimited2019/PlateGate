@@ -1,0 +1,13 @@
+torch>=2.6.0
+transformers==4.46.3
+tokenizers==0.20.3
+opencv-python>=4.8.0
+numpy==1.26.4
+loguru
+tqdm
+torchvision
+tabulate
+psutil
+einops
+addict 
+easydic
